@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+
+
+<StackPane xmlns:fx="http://javafx.com/fxml" 
+            fx:controller="change.it.controller.HomeController"
+            prefWidth="600" prefHeight="400"
+            stylesheets="@style.css"
+            styleClass="home-pane">
+
+    <children>
+        
+        <VBox layoutX="150" layoutY="100" spacing="20" alignment="CENTER" styleClass="container-box">
+                    <ImageView fx:id="logoImageView" fitHeight="64" fitWidth="64" preserveRatio="true" pickOnBounds="false" smooth="true" />
+                
+            
+            <Label text="Benvenuto in UniMappy!" styleClass="title-label"/>
+            
+            <VBox spacing="10" alignment="CENTER">
+                <Button fx:id="loadMapButton" text="Carica mappa" onAction="#loadDefaultMap" styleClass="main-button"/>
+                <Button fx:id="openSettings" text="Impostazioni" onAction="#handleSettings" styleClass="main-button"/>
+                <Button text="Esci" onAction="#handleClose" styleClass="main-button" />
+                
+            </VBox>
+        </VBox>
+    </children>
+</StackPane>

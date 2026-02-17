@@ -1,0 +1,72 @@
+/* Tema Chiaro */
+
+.root {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #222222;
+}
+
+.label, .button {
+    -fx-text-fill: #222222;
+}
+
+.label-theme {
+    -fx-text-fill: #222222 !important;
+}
+
+.combo-box-base, .list-cell {
+    -fx-background-color: #ffffff;
+    -fx-text-fill: #222222;
+    -fx-min-width: 140px;
+}
+
+.main-combo-box {
+    -fx-background-color: #ffffff !important;
+    -fx-border-color: #d0d0d0 !important;
+}
+
+.main-combo-box .list-cell {
+    -fx-background-color: #ffffff !important;
+    -fx-text-fill: #222222 !important;
+}
+
+.main-combo-box .list-cell:selected {
+    -fx-background-color: #e8e8e8 !important;
+    -fx-text-fill: #2b3a67 !important;
+}
+
+.main-combo-box .list-cell:hover {
+    -fx-background-color: #f0f4ff !important;
+    -fx-text-fill: #222222 !important;
+}
+
+.main-combo-box .list-view {
+    -fx-background-color: #ffffff !important;
+    -fx-border-color: #d0d0d0 !important;
+}
+
+.home-pane {
+    -fx-background-color: linear-gradient(to bottom right, #f0f4ff, #d2e3ff) !important;
+}
+
+.container-box {
+    -fx-background-color: white !important;
+}
+
+.title-label {
+    -fx-text-fill: #2b3a67 !important;
+}
+
+.main-button {
+    -fx-background-color: #4a90e2 !important;
+    -fx-text-fill: white !important;
+}
+.emoji {
+    font-family: "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", sans-serif;
+}
+
+.text-field.error {
+    -fx-border-color: red !important;
+    -fx-border-width: 2px !important;
+}
+
+

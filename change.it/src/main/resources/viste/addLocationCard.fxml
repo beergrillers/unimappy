@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.image.Image?>
+<VBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="change.it.controller.AddLocationCardController" fx:id="cardRoot" spacing="18" alignment="CENTER" styleClass="card-pane" maxWidth="600" style="-fx-background-radius: 18; -fx-effect: dropshadow(gaussian, #888, 16, 0.4, 0, 4);">
+    <Label text="Aggiungi Posizione" styleClass="title-label" style="-fx-font-size: 30px; -fx-font-weight: bold; -fx-padding: 24 0 0 0;" />
+    <Label text="aggiungi o modificauna posizione." styleClass="subtitle-label" style="-fx-font-size: 17px; -fx-text-fill: #555; -fx-padding: 0 0 8 0;" />
+    <VBox spacing="20" styleClass="form-group" alignment="CENTER" style="-fx-background-color: #f8faff; -fx-background-radius: 14; -fx-padding: 28 32 18 32; -fx-border-color: #e0e6ed; -fx-border-width: 1;">
+        <HBox spacing="8" alignment="CENTER">
+            <ImageView fitWidth="20" fitHeight="20" styleClass="icon" pickOnBounds="true" preserveRatio="true" >
+                <image>
+                    <Image url="@icons/destination.png" />
+                </image>
+            </ImageView>
+            <TextField fx:id="locationNameField" promptText="Nome posizione" styleClass="main-field" style="-fx-font-size: 18px; -fx-padding: 8 12;" minWidth="180" prefWidth="180" />
+        </HBox>
+        <HBox spacing="8" alignment="CENTER">
+            <ImageView fitWidth="20" fitHeight="20" styleClass="icon" pickOnBounds="true" preserveRatio="true" >
+                <image>
+                    <Image url="@icons/info.png" />
+                </image>
+            </ImageView>
+            <TextField fx:id="latitudeField" promptText="Latitudine" styleClass="main-field" style="-fx-font-size: 18px; -fx-padding: 8 12;" minWidth="180" prefWidth="180" />
+        </HBox>
+        <HBox spacing="8" alignment="CENTER">
+            <ImageView fitWidth="20" fitHeight="20" styleClass="icon" pickOnBounds="true" preserveRatio="true" >
+                <image>
+                    <Image url="@icons/info.png" />
+                </image>
+            </ImageView>
+            <TextField fx:id="longitudeField" promptText="Longitudine" styleClass="main-field" style="-fx-font-size: 18px; -fx-padding: 8 12;" minWidth="180" prefWidth="180" />
+        </HBox>
+    </VBox>
+    <HBox spacing="18" alignment="CENTER" style="-fx-padding: 24 0 24 0;">
+        <Button fx:id="saveButton" text="Salva" styleClass="main-button" minWidth="110" />
+        <Button fx:id="cancelButton" text="Annulla" styleClass="secondary-button" minWidth="110" />
+    </HBox>
+</VBox>

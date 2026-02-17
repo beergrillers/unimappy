@@ -1,0 +1,265 @@
+.back-button * {
+    -fx-fill: #ffffff !important;
+    fill: #ffffff !important;
+    -fx-stroke: #ffffff !important;
+    stroke: #ffffff !important;
+}
+.root {
+    -fx-background-color: #111111 !important;
+    background-color: #111111 !important;
+    -fx-text-fill: #ffffff !important;
+}
+
+.label, .button {
+    -fx-text-fill: #ffffff;
+}
+
+.combo-box-base, .list-cell {
+    -fx-background-color: #111111;
+    background-color: #111111;
+    -fx-text-fill: #ffffff;
+    -fx-min-width: 140px;
+    min-width: 140px;
+    -fx-border-color: #333333;
+    border-color: #333333;
+}
+
+.main-combo-box {
+    -fx-background-color: #111111 !important;
+    background-color: #111111 !important;
+    -fx-border-color: #333333 !important;
+    border-color: #333333 !important;
+}
+
+.main-combo-box .list-cell {
+    -fx-background-color: #111111 !important;
+    background-color: #111111 !important;
+    -fx-text-fill: #ffffff !important;
+}
+
+.main-combo-box .list-cell:selected {
+    -fx-background-color: #333333 !important;
+    background-color: #333333 !important;
+    -fx-text-fill: #ffffff !important;
+}
+
+.main-combo-box .list-cell:hover {
+    -fx-background-color: #222222 !important;
+    background-color: #222222 !important;
+    -fx-text-fill: #ffffff !important;
+}
+
+.main-combo-box .list-view {
+    -fx-background-color: #111111 !important;
+    background-color: #111111 !important;
+    -fx-border-color: #333333 !important;
+    border-color: #333333 !important;
+    border-color: #333333 !important;
+}
+
+.home-pane {
+    -fx-background-color: #111111 !important;
+    background-color: #111111 !important;
+}
+/* Uniforma il background delle card delle impostazioni in dark mode */
+.settings-card {
+    -fx-background-color: #222222 !important;
+    background-color: #222222 !important;
+    -fx-background-radius: 16;
+    -fx-padding: 20;
+    padding: 20px;
+}
+
+/* Forza il colore chiaro su tutte le label e radio button nelle card delle impostazioni */
+.settings-card, .settings-card .label, .settings-card .settings-section-title, .settings-card .settings-label, .settings-card .main-check-box, .settings-card .main-radio, .settings-card .combo-box-base, .settings-card .list-cell,
+.settings-card .radio-button, .settings-card .radio-button .label, .settings-card .main-radio, .settings-card .main-radio .label {
+    -fx-text-fill: #f5f5f5 !important;
+    color: #f5f5f5 !important;
+}
+
+.container-box {
+    -fx-background-color: #111111 !important;
+    background-color: #111111 !important;
+    -fx-border-color: #333333 !important;
+    border-color: #333333 !important;
+}
+
+.title-label {
+    -fx-text-fill: #ffffff !important;
+}
+
+.main-button {
+    -fx-background-color: #4a90e2 !important;
+    background-color: #4a90e2 !important;
+    -fx-text-fill: white !important;
+}
+
+.top-bar {
+    -fx-background-color: rgba(45, 45, 45, 0.9) !important; /* #2d2d2d */
+    background-color: rgba(45, 45, 45, 0.9) !important;
+    -fx-effect: dropshadow(gaussian, rgba(255,255,255,0.05), 10, 0.5, 0, 2) !important;
+}
+
+.controls-panel {
+    -fx-background-color: rgba(45, 45, 45, 0.9) !important; /* #2d2d2d */
+    background-color: rgba(45, 45, 45, 0.9) !important;
+    -fx-effect: dropshadow(gaussian, rgba(255,255,255,0.05), 10, 0.5, 0, 2) !important;
+}
+
+.text-field.error {
+    -fx-border-color: red !important;
+    border-color: red !important;
+    -fx-border-width: 2px !important;
+    border-width: 2px !important;
+}
+
+.back-button {
+    -fx-background-color: #222222 !important;
+    background-color: #222222 !important;
+    -fx-border-color: #444444 !important;
+    border-color: #444444 !important;
+}
+
+.back-button .svg-path {
+    -fx-fill: #ffffff !important;
+    fill: #ffffff !important;
+}
+
+.back-button:hover {
+    -fx-background-color: #333333 !important;
+    background-color: #333333 !important;
+}
+
+.subtitle-label {
+    -fx-text-fill: #ffffff !important;
+}
+
+.map-container {
+    -fx-background-color: rgba(45, 45, 45, 0.9) !important; /* #2d2d2d */
+    background-color: rgba(45, 45, 45, 0.9) !important;
+    -fx-background-radius: 16 !important;
+}
+.emoji {
+    font-family: "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", sans-serif;
+}
+
+/* Dark mode AddConnection panel styles */
+.card-pane {
+    -fx-background-color: #111111 !important;
+    background-color: #111111 !important;
+    -fx-border-color: #333333 !important;
+    border-color: #333333 !important;
+}
+
+.card-pane .form-group {
+    -fx-background-color: #000000 !important;
+    background-color: #000000 !important;
+    -fx-border-color: #333333 !important;
+    border-color: #333333 !important;
+}
+
+.card-pane .main-field {
+    -fx-background-color: #222222 !important;
+    background-color: #222222 !important;
+    -fx-text-fill: #ffffff !important;
+    -fx-border-color: #333333 !important;
+    border-color: #333333 !important;
+}
+
+.card-pane .secondary-button {
+    -fx-background-color: #444444 !important;
+    background-color: #444444 !important;
+    -fx-text-fill: #ffffff !important;
+}
+
+.card-pane .secondary-button:hover {
+    -fx-background-color: #555555 !important;
+    background-color: #555555 !important;
+}
+
+.card-pane .divider {
+    -fx-background-color: #333333 !important;
+    background-color: #333333 !important;
+}
+
+/* Dark mode route calculation panel background */
+#routePanel {
+    -fx-background-color: #181818 !important;
+    background-color: #181818 !important;
+    -fx-border-color: #2a2a2a !important;
+    border-color: #2a2a2a !important;
+}
+
+/* Route panel class (alternative hook) */
+.route-panel {
+    -fx-background-color: #181818 !important;
+    background-color: #181818 !important;
+    -fx-border-color: #2a2a2a !important;
+    border-color: #2a2a2a !important;
+}
+
+/* Route option cards - dark override */
+.route-option-card {
+    /* Nuova palette: card leggermente più chiara del pannello per emergere */
+    -fx-background-color: #202427 !important;
+    background-color: #202427 !important;
+    -fx-border-color: #2c3034 !important;
+    border-color: #2c3034 !important;
+}
+.secondary-button {
+    -fx-background-color: #2a2d31 !important;
+    background-color: #2a2d31 !important;
+    -fx-border-color: #3a3f44 !important;
+    border-color: #3a3f44 !important;
+    -fx-text-fill: #f5f7fa !important;
+    -fx-font-weight: bold;
+    font-weight: bold;
+}
+.secondary-button:hover {
+    -fx-background-color: #343a40 !important;
+    background-color: #343a40 !important;
+    -fx-border-color: #444c52 !important;
+    border-color: #444c52 !important;
+}
+.secondary-button:pressed {
+    -fx-background-color: #1f2428 !important;
+    background-color: #1f2428 !important;
+}
+.route-option-card:hover {
+    -fx-background-color: #262b2f !important;
+    background-color: #262b2f !important;
+}
+.route-option-card.selected {
+    -fx-border-color: #4a90e2 !important;
+    border-color: #4a90e2 !important;
+    -fx-background-color: #1f2a34 !important; /* leggera tinta blu/grigia */
+    background-color: #1f2a34 !important;
+}
+.route-option-title { -fx-text-fill: #f5f5f5 !important; }
+.route-option-desc { -fx-text-fill: #b8c2cc !important; }
+
+/* Secondary button inside route card */
+.secondary-button.route-option-button {
+    -fx-background-color: #2a2f35 !important;
+    background-color: #2a2f35 !important;
+    -fx-text-fill: #e0e6eb !important;
+    -fx-border-color: #3a4046 !important;
+    border-color: #3a4046 !important;
+}
+.secondary-button.route-option-button:hover {
+    -fx-background-color: #343a40 !important;
+    background-color: #343a40 !important;
+}
+
+/* Migliora la leggibilità dei radio button e delle label anche se disabilitati */
+.radio-button, .radio-button .label, .main-radio, .main-radio .label {
+    -fx-text-fill: #ffffff !important;
+    color: #ffffff !important;
+    opacity: 1 !important;
+}
+
+.radio-button:disabled, .radio-button:disabled .label, .main-radio:disabled, .main-radio:disabled .label {
+    -fx-text-fill: #cccccc !important;
+    color: #cccccc !important;
+    opacity: 1 !important;
+}

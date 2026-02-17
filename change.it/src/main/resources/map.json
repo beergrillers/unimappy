@@ -1,0 +1,672 @@
+{
+  "locations" : [ {
+    "name" : "Milano",
+    "coordinates" : {
+      "latitude" : 45.4642,
+      "longitude" : 9.19
+    }
+  }, {
+    "name" : "Torino",
+    "coordinates" : {
+      "latitude" : 45.0703,
+      "longitude" : 7.6869
+    }
+  }, {
+    "name" : "Genova",
+    "coordinates" : {
+      "latitude" : 44.4056,
+      "longitude" : 8.9463
+    }
+  }, {
+    "name" : "Bologna",
+    "coordinates" : {
+      "latitude" : 44.4949,
+      "longitude" : 11.3426
+    }
+  }, {
+    "name" : "Firenze",
+    "coordinates" : {
+      "latitude" : 43.7696,
+      "longitude" : 11.2558
+    }
+  }, {
+    "name" : "Roma",
+    "coordinates" : {
+      "latitude" : 41.9028,
+      "longitude" : 12.4964
+    }
+  }, {
+    "name" : "Napoli",
+    "coordinates" : {
+      "latitude" : 40.8518,
+      "longitude" : 14.2681
+    }
+  }, {
+    "name" : "Venezia",
+    "coordinates" : {
+      "latitude" : 45.4408,
+      "longitude" : 12.3155,
+      "x" : 481,
+      "y" : 182
+    }
+  }, {
+    "name" : "Bari",
+    "coordinates" : {
+      "latitude" : 41.1171,
+      "longitude" : 16.8719,
+      "x" : 752,
+      "y" : 533
+    }
+  }, {
+    "name" : "L'Aquila",
+    "coordinates" : {
+      "latitude" : 42.3496,
+      "longitude" : 13.3995,
+      "x" : 556,
+      "y" : 444
+    }
+  }, {
+    "name" : "Perugia",
+    "coordinates" : {
+      "latitude" : 43.1107,
+      "longitude" : 12.3908,
+      "x" : 490,
+      "y" : 380
+    }
+  }, {
+    "name" : "Ancona",
+    "coordinates" : {
+      "latitude" : 43.6158,
+      "longitude" : 13.5189,
+      "x" : 555,
+      "y" : 337
+    }
+  }, {
+    "name" : "Palermo",
+    "coordinates" : {
+      "latitude" : 38.1157,
+      "longitude" : 13.3615,
+      "x" : 545,
+      "y" : 758
+    }
+  }, {
+    "name" : "Catanzaro",
+    "coordinates" : {
+      "latitude" : 38.9097,
+      "longitude" : 16.5877,
+      "x" : 735,
+      "y" : 708
+    }
+  }, {
+    "name" : "Campobasso",
+    "coordinates" : {
+      "latitude" : 41.5595,
+      "longitude" : 14.6597,
+      "x" : 622,
+      "y" : 496
+    }
+  }, {
+    "name" : "Trento",
+    "coordinates" : {
+      "latitude" : 46.0707,
+      "longitude" : 11.1211,
+      "x" : 408,
+      "y" : 93
+    }
+  }, {
+    "name" : "Aosta",
+    "coordinates" : {
+      "latitude" : 45.737,
+      "longitude" : 7.3201,
+      "x" : 180,
+      "y" : 155
+    }
+  }, {
+    "name" : "Cagliari",
+    "coordinates" : {
+      "latitude" : 39.2238,
+      "longitude" : 9.1217,
+      "x" : 300,
+      "y" : 678
+    }
+  }, {
+    "name" : "Potenza",
+    "coordinates" : {
+      "latitude" : 40.6394,
+      "longitude" : 15.8057,
+      "x" : 691,
+      "y" : 570
+    }
+  }, {
+    "name" : "Trieste",
+    "coordinates" : {
+      "latitude" : 45.6495,
+      "longitude" : 13.7768,
+      "x" : 570,
+      "y" : 166
+    }
+  }],
+  "connections" : [ {
+    "type" : "Autostrada",
+    "name" : "A1",
+    "start" : "Milano",
+    "end" : "Bologna",
+    "distance" : 215,
+    "speedLimit" : 130,
+    "tollCost" : 18.5
+  }, {
+    "type" : "Autostrada",
+    "name" : "A1",
+    "start" : "Bologna",
+    "end" : "Firenze",
+    "distance" : 105,
+    "speedLimit" : 130,
+    "tollCost" : 10.2
+  }, {
+    "type" : "Autostrada",
+    "name" : "A1",
+    "start" : "Firenze",
+    "end" : "Roma",
+    "distance" : 274,
+    "speedLimit" : 130,
+    "tollCost" : 21.0
+  }, {
+    "type" : "Autostrada",
+    "name" : "A4",
+    "start" : "Milano",
+    "end" : "Torino",
+    "distance" : 140,
+    "speedLimit" : 130,
+    "tollCost" : 15.0
+  }, {
+    "type" : "Autostrada",
+    "name" : "A7",
+    "start" : "Milano",
+    "end" : "Genova",
+    "distance" : 145,
+    "speedLimit" : 130,
+    "tollCost" : 13.5
+  }, {
+    "type" : "Superstrada",
+    "name" : "SS1",
+    "start" : "Genova",
+    "end" : "Roma",
+    "distance" : 500,
+    "speedLimit" : 110,
+    "dualCarriagewayKm" : 300
+  }, {
+    "type" : "StradaStatale",
+    "name" : "SS9",
+    "start" : "Bologna",
+    "end" : "Milano",
+    "distance" : 215,
+    "speedLimit" : 90,
+    "semafori" : 12
+  }, {
+    "type" : "StradaStatale",
+    "name" : "SS7",
+    "start" : "Roma",
+    "end" : "Napoli",
+    "distance" : 225,
+    "speedLimit" : 90,
+    "semafori" : 15
+  }, {
+    "type" : "Autostrada",
+    "name" : "A14",
+    "start" : "Bologna",
+    "end" : "Ancona",
+    "distance" : 210,
+    "speedLimit" : 130,
+    "tollCost" : 18.0
+  }, {
+    "type" : "Superstrada",
+    "name" : "SS3bis",
+    "start" : "Perugia",
+    "end" : "Ancona",
+    "distance" : 115,
+    "speedLimit" : 110,
+    "dualCarriagewayKm" : 80
+  }, {
+    "type" : "StradaStatale",
+    "name" : "SS4",
+    "start" : "Roma",
+    "end" : "L'Aquila",
+    "distance" : 120,
+    "speedLimit" : 90,
+    "semafori" : 10
+  }, {
+    "type" : "Autostrada",
+    "name" : "A3",
+    "start" : "Napoli",
+    "end" : "Potenza",
+    "distance" : 180,
+    "speedLimit" : 130,
+    "tollCost" : 16.0
+  }, {
+    "type" : "StradaStatale",
+    "name" : "SS106",
+    "start" : "Catanzaro",
+    "end" : "Bari",
+    "distance" : 300,
+    "speedLimit" : 90,
+    "semafori" : 20
+  }, {
+    "type" : "Autostrada",
+    "name" : "A23",
+    "start" : "Trieste",
+    "end" : "Venezia",
+    "distance" : 160,
+    "speedLimit" : 130,
+    "tollCost" : 15.0
+  }, {
+    "type" : "StradaStatale",
+    "name" : "SS16",
+    "start" : "Ancona",
+    "end" : "Bari",
+    "distance" : 400,
+    "speedLimit" : 90,
+    "semafori" : 20
+  }, {
+    "type" : "Superstrada",
+    "name" : "SS407",
+    "start" : "Potenza",
+    "end" : "Bari",
+    "distance" : 140,
+    "speedLimit" : 110,
+    "dualCarriagewayKm" : 80
+  }, {
+    "type" : "StradaStatale",
+    "name" : "SS17",
+    "start" : "L'Aquila",
+    "end" : "Campobasso",
+    "distance" : 150,
+    "speedLimit" : 90,
+    "semafori" : 8
+  }, {
+    "type" : "Traghetto",
+    "name" : "Ferry",
+    "start" : "Napoli",
+    "end" : "Palermo",
+    "distance" : 350,
+    "speedLimit" : 40,
+    "ticketCost" : 50
+  }, {
+    "type" : "Traghetto",
+    "name" : "Ferry",
+    "start" : "Cagliari",
+    "end" : "Palermo",
+    "distance" : 400,
+    "speedLimit" : 40,
+    "ticketCost" : 50
+  }, {
+    "type" : "StradaStatale",
+    "name" : "SS-Aosta-Torino",
+    "start" : "Aosta",
+    "end" : "Torino",
+    "distance" : 110,
+    "speedLimit" : 90,
+    "semafori" : 8
+  }, {
+    "type" : "StradaStatale",
+    "name" : "SS-Torino-Genova",
+    "start" : "Torino",
+    "end" : "Genova",
+    "distance" : 170,
+    "speedLimit" : 90,
+    "semafori" : 12
+  }, {
+    "type" : "StradaStatale",
+    "name" : "SS-Genova-Venezia",
+    "start" : "Genova",
+    "end" : "Venezia",
+    "distance" : 350,
+    "speedLimit" : 90,
+    "semafori" : 15
+  }, {
+    "type" : "StradaStatale",
+    "name" : "SS-Venezia-Trieste",
+    "start" : "Venezia",
+    "end" : "Trieste",
+    "distance" : 160,
+    "speedLimit" : 90,
+    "semafori" : 10
+  }, {
+    "type" : "StradaStatale",
+    "name" : "SS-Torino-Trento",
+    "start" : "Torino",
+    "end" : "Trento",
+    "distance" : 350,
+    "speedLimit" : 90,
+    "semafori" : 10
+  }, {
+    "type" : "StradaStatale",
+    "name" : "SS-Trento-Aosta",
+    "start" : "Trento",
+    "end" : "Aosta",
+    "distance" : 400,
+    "speedLimit" : 90,
+    "semafori" : 10
+  }, {
+    "type" : "StradaStatale",
+    "name" : "SS-Trento-Bologna",
+    "start" : "Trento",
+    "end" : "Bologna",
+    "distance" : 250,
+    "speedLimit" : 90,
+    "semafori" : 10
+  }, {
+    "type" : "StradaStatale",
+    "name" : "SS-Bologna-Ancona",
+    "start" : "Bologna",
+    "end" : "Ancona",
+    "distance" : 210,
+    "speedLimit" : 90,
+    "semafori" : 10
+  }, {
+    "type" : "StradaStatale",
+    "name" : "SS-Perugia-L'Aquila",
+    "start" : "Perugia",
+    "end" : "L'Aquila",
+    "distance" : 150,
+    "speedLimit" : 90,
+    "semafori" : 8
+  }, {
+    "type" : "StradaStatale",
+    "name" : "SS-L'Aquila-Campobasso",
+    "start" : "L'Aquila",
+    "end" : "Campobasso",
+    "distance" : 150,
+    "speedLimit" : 90,
+    "semafori" : 8
+  }, {
+    "type" : "StradaStatale",
+    "name" : "SS-Campobasso-Napoli",
+    "start" : "Campobasso",
+    "end" : "Napoli",
+    "distance" : 120,
+    "speedLimit" : 90,
+    "semafori" : 8
+  }, {
+    "type" : "StradaStatale",
+    "name" : "SS-Napoli-Bari",
+    "start" : "Napoli",
+    "end" : "Bari",
+    "distance" : 260,
+    "speedLimit" : 90,
+    "semafori" : 10
+  }, {
+    "type" : "StradaStatale",
+    "name" : "SS-Bari-Potenza",
+    "start" : "Bari",
+    "end" : "Potenza",
+    "distance" : 140,
+    "speedLimit" : 90,
+    "semafori" : 8
+  }, {
+    "type" : "StradaStatale",
+    "name" : "SS-Potenza-Catanzaro",
+    "start" : "Potenza",
+    "end" : "Catanzaro",
+    "distance" : 200,
+    "speedLimit" : 90,
+    "semafori" : 8
+  }, {
+    "type" : "Traghetto",
+    "name" : "Ferry-Cagliari-Palermo",
+    "start" : "Cagliari",
+    "end" : "Palermo",
+    "distance" : 400,
+    "speedLimit" : 40,
+    "ticketCost" : 50
+  }, {
+    "type" : "Traghetto",
+    "name" : "Ferry-Cagliari-Napoli",
+    "start" : "Cagliari",
+    "end" : "Napoli",
+    "distance" : 500,
+    "speedLimit" : 40,
+    "ticketCost" : 55
+  }, {
+    "type" : "Autostrada",
+    "name" : "Pierpaolo",
+    "start" : "Torino",
+    "end" : "Bologna",
+    "distance" : 100000.0,
+    "speedLimit" : 400,
+    "tollCost" : 3.0
+  } ],
+  "pointsOfInterest" : [ {
+    "type" : "Hotel",
+    "name" : "Hotel Milano Centrale",
+    "description" : "Hotel vicino alla stazione centrale",
+    "location" : "Milano",
+    "prezzoMedio" : 120,
+    "numeroStelle" : 4
+  }, {
+    "type" : "Hotel",
+    "name" : "Grand Hotel Roma",
+    "description" : "Lussuoso hotel in centro",
+    "location" : "Roma",
+    "prezzoMedio" : 200,
+    "numeroStelle" : 5
+  }, {
+    "type" : "Restaurant",
+    "name" : "Trattoria da Mario",
+    "description" : "Cucina tipica toscana",
+    "location" : "Firenze",
+    "tipoCucina" : "Toscana",
+    "orariApertura" : "12:00",
+    "orariChiusura" : "23:00"
+  }, {
+    "type" : "Restaurant",
+    "name" : "Pizzeria Napoli",
+    "description" : "La vera pizza napoletana",
+    "location" : "Napoli",
+    "tipoCucina" : "Pizza",
+    "orariApertura" : "11:00",
+    "orariChiusura" : "00:00"
+  }, {
+    "type" : "GasStation",
+    "name" : "Q8 Milano",
+    "description" : "Stazione di servizio Q8",
+    "location" : "Milano",
+    "prezzoDiesel" : 1.85,
+    "prezzoBenzina" : 1.95
+  }, {
+    "type" : "GasStation",
+    "name" : "Eni Roma",
+    "description" : "Stazione di servizio Eni",
+    "location" : "Roma",
+    "prezzoDiesel" : 1.8,
+    "prezzoBenzina" : 1.92
+  }, {
+    "type" : "Hotel",
+    "name" : "Hotel Venezia Palace",
+    "description" : "Hotel di lusso con vista canali",
+    "location" : "Venezia",
+    "prezzoMedio" : 210,
+    "numeroStelle" : 5
+  }, {
+    "type" : "Restaurant",
+    "name" : "Osteria del Porto",
+    "description" : "Pesce fresco e cucina veneta",
+    "location" : "Venezia",
+    "tipoCucina" : "Veneta",
+    "orariApertura" : "12:00",
+    "orariChiusura" : "23:00"
+  }, {
+    "type" : "GasStation",
+    "name" : "IP Bari Centro",
+    "description" : "Stazione di servizio centrale",
+    "location" : "Bari",
+    "prezzoDiesel" : 1.79,
+    "prezzoBenzina" : 1.9
+  }, {
+    "type" : "Hotel",
+    "name" : "Hotel L'Aquila Blu",
+    "description" : "Hotel moderno in centro",
+    "location" : "L'Aquila",
+    "prezzoMedio" : 95,
+    "numeroStelle" : 3
+  }, {
+    "type" : "Restaurant",
+    "name" : "Ristorante Perugia Antica",
+    "description" : "Cucina umbra tradizionale",
+    "location" : "Perugia",
+    "tipoCucina" : "Umbra",
+    "orariApertura" : "12:30",
+    "orariChiusura" : "22:30"
+  }, {
+    "type" : "Hotel",
+    "name" : "Hotel Ancona Mare",
+    "description" : "Hotel fronte mare",
+    "location" : "Ancona",
+    "prezzoMedio" : 110,
+    "numeroStelle" : 4
+  }, {
+    "type" : "Restaurant",
+    "name" : "Trattoria Palermo",
+    "description" : "Cucina siciliana tipica",
+    "location" : "Palermo",
+    "tipoCucina" : "Siciliana",
+    "orariApertura" : "13:00",
+    "orariChiusura" : "23:30"
+  }, {
+    "type" : "Hotel",
+    "name" : "Hotel Catanzaro Centro",
+    "description" : "Hotel centrale e moderno",
+    "location" : "Catanzaro",
+    "prezzoMedio" : 80,
+    "numeroStelle" : 3
+  }, {
+    "type" : "GasStation",
+    "name" : "Esso Campobasso",
+    "description" : "Stazione di servizio Esso",
+    "location" : "Campobasso",
+    "prezzoDiesel" : 1.81,
+    "prezzoBenzina" : 1.91
+  }, {
+    "type" : "Hotel",
+    "name" : "Hotel Trento Dolomiti",
+    "description" : "Hotel panoramico sulle Dolomiti",
+    "location" : "Trento",
+    "prezzoMedio" : 130,
+    "numeroStelle" : 4
+  }, {
+    "type" : "Restaurant",
+    "name" : "Ristorante Aosta Alpino",
+    "description" : "Cucina valdostana",
+    "location" : "Aosta",
+    "tipoCucina" : "Valdostana",
+    "orariApertura" : "12:00",
+    "orariChiusura" : "21:30"
+  }, {
+    "type" : "Hotel",
+    "name" : "Hotel Cagliari Marina",
+    "description" : "Hotel vicino al porto",
+    "location" : "Cagliari",
+    "prezzoMedio" : 105,
+    "numeroStelle" : 4
+  }, {
+    "type" : "Restaurant",
+    "name" : "Ristorante Potenza Lucana",
+    "description" : "Cucina lucana tipica",
+    "location" : "Potenza",
+    "tipoCucina" : "Lucana",
+    "orariApertura" : "12:00",
+    "orariChiusura" : "22:00"
+  }, {
+    "type" : "Hotel",
+    "name" : "Hotel Trieste Europa",
+    "description" : "Hotel centrale con vista mare",
+    "location" : "Trieste",
+    "prezzoMedio" : 120,
+    "numeroStelle" : 4
+  }, {
+    "type" : "Hotel",
+    "name" : "Hotel Laguna",
+    "description" : "Hotel con vista sulla laguna",
+    "location" : "Venezia",
+    "prezzoMedio" : 180,
+    "numeroStelle" : 4
+  }, {
+    "type" : "Restaurant",
+    "name" : "Osteria Triestina",
+    "description" : "Cucina di mare",
+    "location" : "Trieste",
+    "tipoCucina" : "Pesce",
+    "orariApertura" : "12:00",
+    "orariChiusura" : "22:00"
+  }, {
+    "type" : "GasStation",
+    "name" : "IP Bari",
+    "description" : "Stazione di servizio IP",
+    "location" : "Bari",
+    "prezzoDiesel" : 1.78,
+    "prezzoBenzina" : 1.89
+  }, {
+    "type" : "Hotel",
+    "name" : "Hotel Trentino",
+    "description" : "Hotel in montagna",
+    "location" : "Trento",
+    "prezzoMedio" : 110,
+    "numeroStelle" : 3
+  }, {
+    "type" : "Restaurant",
+    "name" : "Ristorante Sardo",
+    "description" : "Cucina tipica sarda",
+    "location" : "Cagliari",
+    "tipoCucina" : "Sarda",
+    "orariApertura" : "13:00",
+    "orariChiusura" : "23:00"
+  }, {
+    "type" : "Hotel",
+    "name" : "Hotel Palermo Centro",
+    "description" : "Hotel in centro città",
+    "location" : "Palermo",
+    "prezzoMedio" : 95,
+    "numeroStelle" : 3
+  }, {
+    "type" : "GasStation",
+    "name" : "Esso Catanzaro",
+    "description" : "Stazione di servizio Esso",
+    "location" : "Catanzaro",
+    "prezzoDiesel" : 1.82,
+    "prezzoBenzina" : 1.93
+  }, {
+    "type" : "Hotel",
+    "name" : "Hotel Aosta",
+    "description" : "Hotel vicino alle Alpi",
+    "location" : "Aosta",
+    "prezzoMedio" : 130,
+    "numeroStelle" : 4
+  }, {
+    "type" : "Hotel",
+    "name" : "Hotel Campobasso",
+    "description" : "Hotel centrale",
+    "location" : "Campobasso",
+    "prezzoMedio" : 80,
+    "numeroStelle" : 3
+  }, {
+    "type" : "Hotel",
+    "name" : "Hotel Potenza",
+    "description" : "Hotel panoramico",
+    "location" : "Potenza",
+    "prezzoMedio" : 85,
+    "numeroStelle" : 3
+  }, {
+    "type" : "Hotel",
+    "name" : "Hotel L'Aquila",
+    "description" : "Hotel storico",
+    "location" : "L'Aquila",
+    "prezzoMedio" : 90,
+    "numeroStelle" : 3
+  }, {
+    "type" : "Hotel",
+    "name" : "Hotel Ancona",
+    "description" : "Hotel sul mare",
+    "location" : "Ancona",
+    "prezzoMedio" : 100,
+    "numeroStelle" : 4
+  } ]
+}

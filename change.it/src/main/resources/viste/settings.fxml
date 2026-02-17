@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane xmlns:fx="http://javafx.com/fxml"
+           fx:controller="change.it.controller.SettingsController"
+           prefWidth="800" prefHeight="600"
+           stylesheets="@style.css"
+           styleClass="home-pane settings-root">
+
+    <VBox alignment="TOP_CENTER" spacing="20" maxWidth="700">
+        <padding>
+            <Insets top="30" right="20" bottom="30" left="20" />
+        </padding>
+
+        <Label text="Impostazioni" styleClass="title-label" style="-fx-font-size: 28px; -fx-padding: 0 0 10 0;"/>
+
+        <!-- Pannello Aspetto e Visualizzazione -->
+        <VBox styleClass="settings-card" spacing="15">
+            <Label text="Aspetto e Visualizzazione" styleClass="settings-section-title"/>
+            <HBox alignment="CENTER_LEFT" spacing="10">
+                <Label text="Tema applicazione:" styleClass="settings-label"/>
+                <ComboBox fx:id="themeComboBox" prefWidth="180" styleClass="main-combo-box"/>
+            </HBox>
+            <VBox spacing="8">
+                <Label text="Mostra sulla mappa:" styleClass="settings-label"/>
+                <HBox spacing="20" style="-fx-padding: 5 0 0 10;">
+                    <CheckBox fx:id="showRestaurantsCheck" text="Ristoranti" styleClass="main-check-box"/>
+                    <CheckBox fx:id="showHotelsCheck" text="Hotel" styleClass="main-check-box"/>
+                    <CheckBox fx:id="showGasStationsCheck" text="Stazioni di Servizio" styleClass="main-check-box"/>
+                </HBox>
+            </VBox>
+            <VBox spacing="8">
+                <Label text="Elementi della mappa:" styleClass="settings-label"/>
+                <HBox spacing="20" style="-fx-padding: 5 0 0 10;">
+                    <CheckBox fx:id="showAllRoadsCheck" text="Mostra tutte le strade" styleClass="main-check-box"/>
+                </HBox>
+            </VBox>
+        </VBox>
+
+        <!-- Pannello Preferenze di Percorso -->
+        <VBox styleClass="settings-card" spacing="15">
+            <Label text="Preferenze di Percorso" styleClass="settings-section-title"/>
+            <HBox alignment="CENTER_LEFT" spacing="10">
+                <Label text="Opzione predefinita:" styleClass="settings-label"/>
+                <fx:define>
+                    <ToggleGroup fx:id="defaultRouteOptionsGroup" />
+                </fx:define>
+                <RadioButton fx:id="fastestRouteRadio" text="Più veloce" toggleGroup="$defaultRouteOptionsGroup" styleClass="main-radio"/>
+                <RadioButton fx:id="shortestRouteRadio" text="Più corta" toggleGroup="$defaultRouteOptionsGroup" styleClass="main-radio"/>
+                <RadioButton fx:id="avoidTollsRadio" text="Evita pedaggi" toggleGroup="$defaultRouteOptionsGroup" styleClass="main-radio"/>
+            </HBox>
+        </VBox>
+        
+        <!-- Pulsanti Azione -->
+        <HBox alignment="CENTER" spacing="20" style="-fx-padding: 20 0 0 0;">
+            <Button fx:id="backButton" text="Torna alla Home" styleClass="secondary-button" onAction="#handleBackToHome"/>
+            <Button fx:id="backToMapButton" text="Torna alla Mappa" styleClass="secondary-button" onAction="#handleBackToMap"/>
+        </HBox>
+
+        <!-- Sezione About -->
+        <VBox alignment="CENTER" style="-fx-padding: 30 0 0 0;">
+            <Label text="UniMappy v1.0 - Realizzato da I Trecento" style="-fx-font-size: 12px; -fx-text-fill: #888888;"/>
+        </VBox>
+
+    </VBox>
+</StackPane>
