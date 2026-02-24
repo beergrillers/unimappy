@@ -1,87 +1,58 @@
-# UniMappy
+<div align="center">
+  <h1>🗺️ UniMappy</h1>
+  <p><em>Desktop Application for Interactive Route Mapping and Geographic Analysis</em></p>
+  
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/JavaFX-000000?style=for-the-badge&logoColor=white" alt="JavaFX"/>
+  <img src="https://img.shields.io/badge/Maven-C71A22?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven"/>
+</div>
 
-UniMappy è un'applicazione JavaFX per la visualizzazione e l'esplorazione interattiva della mappa d'Italia, con informazioni su città, collegamenti stradali e punti di interesse.
+---
 
-## Caratteristiche principali
+## 📖 About the Project
 
-- Visualizzazione della mappa d'Italia con città collegate graficamente
-- Elenco delle principali città italiane
-- Dettagli su ogni città: coordinate, collegamenti, punti di interesse (hotel, ristoranti, stazioni di servizio, ecc.)
-- Overlay grafico di connessioni e punti sulla mappa
-- Interfaccia moderna
-- Navigazione tra homepage, mappa e impostazioni
+**UniMappy** is a Java-based desktop application designed to model and visualize a geographic network of locations (Cities) and Points of Interest (Hotels, Gas Stations, Restaurants) connected by various types of roads (Highways, State Roads) and Ferries.
 
-### Calcolo e Visualizzazione di Percorsi
-UniMappy integra un potente sistema di routing per pianificare viaggi tra le città:
-- **Selezione di partenza e arrivo**: L'utente può scegliere due città per calcolare il percorso più breve.
-- **Evidenziazione del tragitto**: Il percorso calcolato viene disegnato e messo in risalto direttamente sulla mappa.
-- **Gestione degli errori**: Se non esiste un collegamento diretto o se vengono inseriti dati non validi, il sistema fornisce un feedback chiaro e non bloccante.
+It allows users to navigate the map, visualize connections, and calculate routes between different nodes in the network.
 
-### Gestione dei Punti di Interesse (POI)
-Per arricchire l'esplorazione, è possibile visualizzare diversi tipi di punti di interesse:
-- **Filtro per categoria**: L'utente può scegliere di mostrare o nascondere categorie di POI come hotel, ristoranti e stazioni di servizio.
-- **Visualizzazione sulla mappa**: I POI selezionati appaiono come icone specifiche sulla mappa, fornendo un contesto visivo immediato.
+### 🎯 Key Features
 
-### Requisiti
-- Java 17 o superiore
-- Maven
+- **Geographic Network Modeling**: Object-Oriented representation of different location types and connection infrastructures.
+- **Route Calculation**: Identifies paths between locations using custom logic (`RouteBuilder`).
+- **Interactive UI**: JavaFX-powered interface with map overlays, panning, zooming, and dynamic data tooltips.
+- **Data Persistence**: Uses `Jackson` to parse and load network data (locations, coordinates, connections) from JSON files.
 
-### Compilazione
+## 🛠️ Technical Implementation
 
-Per compilare il progetto:
+The application strictly adheres to Object-Oriented Programming principles and the Model-View-Controller (MVC) architectural pattern.
 
-```sh
-mvn clean compile
-```
+- **Language Core**: Java 21 with Maven for dependency management.
+- **Frontend**: JavaFX (FXML & Controllers).
+- **Dependencies**:
+  - `jackson-databind` and `jackson-core` (JSON parsing)
+  - `JUnit Jupiter` (Unit testing)
 
-oppure
+---
 
-```sh
-mvn compile
-```
+## 🚀 Getting Started
 
-### Esecuzione
+### Prerequisites
 
-Per avviare l'applicazione:
+- JDK 21 or higher
+- Maven installed
 
-```sh
-mvn exec:java -Dexec.mainClass="change.it.Runner"
-```
+### Installation & Execution
 
-Se il plugin `org.codehaus.mojo.exec-maven-plugin` è configurato nel `pom.xml`, il parametro `-Dexec.mainClass` può essere omesso.
+1. **Clone the repository**
 
-Per passare argomenti da linea di comando:
+   ```bash
+   git clone https://github.com/beergrillers/unimappy.git
+   cd unimappy/change.it
+   ```
 
-```sh
-mvn exec:java -Dexec.mainClass="change.it.Runner" -Dexec.args="arg1 arg2"
-```
+2. **Build and Run via Maven**
+   ```bash
+   mvn clean javafx:run
+   ```
 
-### Creazione archivio JAR
-
-Per generare il file JAR eseguibile nella cartella `target`:
-
-```sh
-mvn package
-```
-
-### Installazione nel repository locale
-
-```sh
-mvn install
-```
-
-## Casi d'uso
-
-- Esplorazione delle città italiane e delle loro connessioni principali
-- Visualizzazione di hotel, ristoranti e altri punti di interesse per ogni città
-- Analisi delle distanze e delle tipologie di collegamento tra città
-- Consultazione rapida di informazioni geografiche e turistiche
-
-## Note aggiuntive
-
-- L'interfaccia grafica consente di navigare tra homepage, mappa e impostazioni tramite pulsanti dedicati.
-- I dati della mappa sono caricati da file JSON e visualizzati dinamicamente.
-- L'applicazione è pensata per progetti universitari, demo o come base per sistemi informativi turistici.
-
-
-
+_(If running from an IDE like IntelliJ or Eclipse, ensure the JavaFX module paths are correctly configured or simply run the Maven lifecycle)._
