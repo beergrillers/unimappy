@@ -1,58 +1,81 @@
-<div align="center">
-  <h1>🗺️ UniMappy</h1>
-  <p><em>Desktop Application for Interactive Route Mapping and Geographic Analysis</em></p>
-  
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/JavaFX-000000?style=for-the-badge&logoColor=white" alt="JavaFX"/>
-  <img src="https://img.shields.io/badge/Maven-C71A22?style=for-the-badge&logo=apachemaven&logoColor=white" alt="Maven"/>
-</div>
 
----
+# UniMappy
 
-## 📖 About the Project
+A Java desktop application for exploring a geographic network and calculating routes across an interactive map of Italy. The project was developed as a university exercise in object-oriented design and desktop application architecture.
 
-**UniMappy** is a Java-based desktop application designed to model and visualize a geographic network of locations (Cities) and Points of Interest (Hotels, Gas Stations, Restaurants) connected by various types of roads (Highways, State Roads) and Ferries.
+## Overview
 
-It allows users to navigate the map, visualize connections, and calculate routes between different nodes in the network.
+UniMappy represents cities, points of interest and transport connections as a navigable graph. Its JavaFX interface lets users explore the map, compare route options and inspect distance, travel time, toll and ferry information.
 
-### 🎯 Key Features
+Route calculation is implemented with Dijkstra's algorithm and supports three practical strategies:
 
-- **Geographic Network Modeling**: Object-Oriented representation of different location types and connection infrastructures.
-- **Route Calculation**: Identifies paths between locations using custom logic (`RouteBuilder`).
-- **Interactive UI**: JavaFX-powered interface with map overlays, panning, zooming, and dynamic data tooltips.
-- **Data Persistence**: Uses `Jackson` to parse and load network data (locations, coordinates, connections) from JSON files.
+- Shortest route
+- Fastest route
+- Toll-avoiding route
 
-## 🛠️ Technical Implementation
+## Features
 
-The application strictly adheres to Object-Oriented Programming principles and the Model-View-Controller (MVC) architectural pattern.
+- Interactive map with route overlays and contextual details
+- Network of cities, motorways, state roads, expressways and ferries
+- Hotels, restaurants and fuel stations as configurable points of interest
+- Creation and editing of locations and connections
+- JSON-backed map data
+- Light, dark and system themes
+- Filters for roads and points of interest
 
-- **Language Core**: Java 21 with Maven for dependency management.
-- **Frontend**: JavaFX (FXML & Controllers).
-- **Dependencies**:
-  - `jackson-databind` and `jackson-core` (JSON parsing)
-  - `JUnit Jupiter` (Unit testing)
+## Technical approach
 
----
+The application follows an MVC-oriented structure:
 
-## 🚀 Getting Started
+```text
+domain/       Geographic and transport models
+controller/   JavaFX screen logic
+service/      Location and connection updates
+util/         Routing, map rendering, themes and data loading
+view/         View navigation and dispatch
+```
+
+The project uses:
+
+- Java 21
+- JavaFX 21 with FXML
+- Maven
+- Jackson for JSON processing
+- JUnit 5
+
+## Run locally
 
 ### Prerequisites
 
-- JDK 21 or higher
-- Maven installed
+- JDK 21 or later
+- Maven
 
-### Installation & Execution
+Clone the repository and start the JavaFX application:
 
-1. **Clone the repository**
+```bash
+git clone https://github.com/beergrillers/unimappy.git
+cd unimappy/change.it
+mvn clean javafx:run
+```
 
-   ```bash
-   git clone https://github.com/beergrillers/unimappy.git
-   cd unimappy/change.it
-   ```
+## Tests
 
-2. **Build and Run via Maven**
-   ```bash
-   mvn clean javafx:run
-   ```
+Run the existing Maven tests from `change.it`:
 
-_(If running from an IDE like IntelliJ or Eclipse, ensure the JavaFX module paths are correctly configured or simply run the Maven lifecycle)._
+```bash
+mvn test
+```
+
+## Repository structure
+
+```text
+change.it/       Maven application and source code
+UML/             UML project documentation
+documentation/   Original project documentation
+```
+
+The UML model is available in [UMLUNIMAPPY.pdf](UML/UMLUNIMAPPY.pdf).
+
+## Project context
+
+UniMappy was created as a university project centred on object-oriented programming, graph-based route planning and the development of a desktop interface with JavaFX.
